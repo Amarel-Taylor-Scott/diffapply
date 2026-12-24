@@ -1,0 +1,13 @@
+{"from": "github:Amarel-Taylor-Scott/diffapply/README.md#api", "to": "github:Amarel-Taylor-Scott/diffapply", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/diffapply/README.md#cli", "to": "github:Amarel-Taylor-Scott/diffapply", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/diffapply/README.md#how-the-matching-works-exact-first-then-tolerant", "to": "github:Amarel-Taylor-Scott/diffapply", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/diffapply/README.md#layout", "to": "github:Amarel-Taylor-Scott/diffapply", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/diffapply/README.md#the-problem", "to": "github:Amarel-Taylor-Scott/diffapply", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/diffapply/diffapply", "to": "github:Amarel-Taylor-Scott/diffapply", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/diffapply/diffapply/__init__.py", "to": "github:Amarel-Taylor-Scott/diffapply", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/diffapply/diffapply/__main__.py", "to": "github:Amarel-Taylor-Scott/diffapply", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/diffapply/diffapply/apply.py", "to": "github:Amarel-Taylor-Scott/diffapply", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/diffapply/diffapply/cli.py", "to": "github:Amarel-Taylor-Scott/diffapply", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/diffapply/diffapply/parse.py", "to": "github:Amarel-Taylor-Scott/diffapply", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/diffapply/diffapply/ung_nodes.py", "to": "github:Amarel-Taylor-Scott/diffapply", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/diffapply/tests", "to": "github:Amarel-Taylor-Scott/diffapply", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}

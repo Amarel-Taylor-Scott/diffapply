@@ -1,0 +1,29 @@
+# diffapply
+
+> Reliably apply unified diffs and search-and-replace edit blocks emitted by coding models. Apply the edits an LLM emits, Aider-style SEARCH/REPLACE blocks and unified diffs, tolerantly and stdlib only. Fuzzy context match that never corrupts a file when a hunk doesn't match.
+
+## Start here
+
+- [README](https://github.com/Amarel-Taylor-Scott/diffapply/blob/main/README.md): what it is and how to use it
+
+## On the front page
+
+- [The problem](https://github.com/Amarel-Taylor-Scott/diffapply/blob/main/README.md#the-problem): LLMs describe code edits in two different shapes, and both arrive slightly off: indentation drifts, blank context lines lose their leading space, paths keep their a/ b/ prefixes,
+- [API](https://github.com/Amarel-Taylor-Scott/diffapply/blob/main/README.md#api): The two text-level appliers operate purely in memory, you decide whether to write:
+- [CLI](https://github.com/Amarel-Taylor-Scott/diffapply/blob/main/README.md#cli): It prints a per-file line to stderr ( path, detail / path, detail) then applied K/total, and exits non-zero if any file failed.
+- [How the matching works (exact-first, then tolerant)](https://github.com/Amarel-Taylor-Scott/diffapply/blob/main/README.md#how-the-matching-works-exact-first-then-tolerant): exact substring replace of the first occurrence of search; else a whitespace-insensitive line match (compare each line .strip()ed), swapping in replace verbatim; else ok=False,
+- [Layout](https://github.com/Amarel-Taylor-Scott/diffapply/blob/main/README.md#layout): MIT. Stdlib only, no dependencies, no network, no API keys.
+
+## Parts
+
+- [diffapply/__init__.py](https://github.com/Amarel-Taylor-Scott/diffapply/blob/main/diffapply/__init__.py): diffapply, robustly apply LLM-emitted edits, stdlib only. File diffapply/__init__.py.
+- [apply.py](https://github.com/Amarel-Taylor-Scott/diffapply/blob/main/diffapply/apply.py): Apply parsed edits to text, and, at the top level, to files on disk. File diffapply/apply.py.
+- [cli.py](https://github.com/Amarel-Taylor-Scott/diffapply/blob/main/diffapply/cli.py): diffapply CLI, apply an LLM-emitted patch from the shell. File diffapply/cli.py.
+- [parse.py](https://github.com/Amarel-Taylor-Scott/diffapply/blob/main/diffapply/parse.py): Parse the two edit formats LLMs actually emit. File diffapply/parse.py.
+- [ung_nodes.py](https://github.com/Amarel-Taylor-Scott/diffapply/blob/main/diffapply/ung_nodes.py): UNG node adapters for diffapply, pure, JSON-in/JSON-out wrappers. File diffapply/ung_nodes.py.
+- [__main__.py](https://github.com/Amarel-Taylor-Scott/diffapply/blob/main/diffapply/__main__.py): python -m diffapply → run the CLI. File diffapply/__main__.py.
+
+## As data
+
+- [graph/items.jsonl](https://github.com/Amarel-Taylor-Scott/diffapply/blob/main/graph/items.jsonl): everything above, one JSON object a line
+- [graph/connections.jsonl](https://github.com/Amarel-Taylor-Scott/diffapply/blob/main/graph/connections.jsonl): what belongs to what
